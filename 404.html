@@ -16,7 +16,7 @@
   else if (path === 'bbs/board.php' && /^(news|notice)$/.test(q.get('bo_table') || ''))
     to = q.get('bo_table') + '/' + (/^\d+$/.test(q.get('wr_id') || '') ? q.get('wr_id') + '.html' : '');
   else if (path === 'bbs/content.php' && /^(privacy|provision)$/.test(q.get('co_id') || ''))
-    to = q.get('co_id') + '.html';
+    to = '';
   window.__home = base;
   if (to !== null) l.replace(base + to);
 })();

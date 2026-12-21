@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="robots" content="noindex">
+		<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=no">
+		<title>Error</title>
+	</head>
+	<style>
+		body {font-family:'Pretendard', sans-serif;letter-spacing:-.7px;min-height: 937px;position: relative;margin: 0;}
+		.error {display:flex;align-items:center;position: absolute;top: 50%;transform: translateY(-50%);height: 100%;width: 100%;justify-content: center;}
+		.error .img {margin-right:100px;} 
+		.error h1 {font-size:100px;font-weight:900;margin:0 0 60px;}
+		.error h2 {font-size:50px;font-weight:900;margin:10px 0;line-height:1.4;}
+		
+		@media screen and (max-width: 1500px){
+		body {height:100vh;min-height:auto;}
+		.error .img img {width:250px;}
+		.error .img {margin-right:50px;} 
+		.error h1 {font-size:85px;margin:0 0 50px;}
+		.error h2 {font-size:42px;}
+		}
+
+		@media screen and (max-width: 1250px){
+			.error .img img {width:200px;}
+			.error .img {margin-right:30px;} 
+			.error h1 {font-size:70px;margin:0 0 30px;}
+			.error h2 {font-size:36px;}
+		}
+
+		@media screen and (max-width: 1024px){
+			.error {word-break:keep-all;flex-direction: column;text-align:center;}
+			.error .img {margin:0 0 30px;} 
+			.error .img img {width:150px;}
+			.error .txtbox {padding:0 20px;}
+			.error h1 {font-size:55px;}
+			.error h2 {font-size:30px;}
+		}
+
+		@media screen and (max-width: 640px){
+			.error h2 {font-size:24px;}
+
+		}
+
+	</style>
+	<body>
+		<div class="error">
+			<div class="img"><img src="./img/icon.png" alt="" /></div>
+			<div class="txtbox">
+				<h1>ERROR</h1>
+				<h2>페이지를 찾을 수 없습니다. URL을 다시 확인해주세요.</h2>
+				<h2>Page Not Found. Please check the URL again.</h2>
+			</div>
+		</div>
+	</body>
+</html>

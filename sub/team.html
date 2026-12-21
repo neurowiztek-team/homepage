@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+
+<meta name="format-detection" content="telephone=no, address=no, email=no" />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="canonical" href="../">
+<meta name="title" content="뉴로위즈텍">
+<meta name="keywords" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지"/>
+<meta name="description" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지"/>
+<meta property="og:type" content="website">
+<meta property="og:title" content="뉴로위즈텍">
+<meta property="og:description" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지">
+<meta property="og:url" content="/">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes">
+<meta property="og:image" content="/bc.png" />
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="shortcut icon" href="../favicon.ico">
+<title>뉴로위즈텍</title>
+<link rel="stylesheet" href="../theme/basic/css/default.css">
+<link rel="stylesheet" href="../js/font-awesome/css/font-awesome.min.css">
+<!--[if lte IE 8]>
+<script src="../js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "";
+var g5_bbs_url   = "/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="../js/jquery-1.12.4.min.js"></script>
+<script src="../js/jquery-migrate-1.4.1.min.js"></script>
+<script src="../js/jquery.menu.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/wrest.js"></script>
+<script src="../js/placeholders.min.js"></script>
+</head>
+<body>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css">
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<link rel="stylesheet" href="../css/jquery.fullPage.css">
+<script src="../js/fullPage.js"></script>
+<link rel="stylesheet" href="../css/swiper.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/js/swiper.min.js"></script>
+<link rel="stylesheet" href="../css/noto-sans.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script>
+  AOS.init();
+</script>
+
+
+<!-- <div class="header_wrap">
+	<div class="header">
+		<div class="snb_bg"></div>
+		<div class="logo">
+			<a href="../">
+				<img class="logo1" src="../theme/basic/img/logo1.png" alt="">
+				<img class="logo2" src="../theme/basic/img/logo2.png" alt="">
+			</a>
+		</div>
+		<ul class="gnb">
+			<li>
+				<a class="dep1_a" href="">ABOUT US</a>
+				<ul class="snb snb1">
+					<li><a class="fs15" href="">회사 소개</a></li>
+					<li><a class="fs15" href="">연혁</a></li>
+					<li><a class="fs15" href="">팀원 소개</a></li>
+					<li><a href="">주요 실적</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="">TECH</a>
+			</li>
+			
+			<li>
+				<a class="dep1_a" href="">NEWS</a>
+				<ul class="snb snb3">
+					<li><a href="">공지사항</a></li>
+					<li><a href="">보도자료</a></li>
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="">CONTACT</a>
+				<ul class="snb snb4">
+					<li><a href="">문의하기</a></li>
+									</ul>
+			</li>
+		</ul>		
+	</div>
+</div> -->
+<div class="header_wrap">
+	<div class="header pc">
+		<div class="snb_bg"></div>
+		<div class="logo">
+			<a href="../">
+				<img class="logo1" src="../theme/basic/img/logo4.png" alt="">
+				<img class="logo2" src="../theme/basic/img/logo2.png" alt="">
+			</a>
+		</div>
+		<ul class="gnb">
+			<li>
+				<a class="dep1_a">COMPANY <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb">
+					<li><a class="fs15" href="../sub/about.html">About us</a></li>
+					<li><a class="fs15" href="../sub/history.html">History</a></li>
+					<!-- <li><a class="fs15" href="../sub/team.html">Team</a></li> -->
+					<li><a href="../sub/achieve.html">Achievement</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a">PRODUCT <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb">
+					<li><a class="fs15" href="../sub/measurewiz.html">MeasureWiz</a></li>
+					<li><a class="fs15" href="../sub/vetwiz.html">VetWiz</a></li>
+					<li><a class="fs15" href="../sub/sleepwiz.html">SleepWiz</a></li>
+				</ul>
+			</li>
+			
+			<li>
+				<a class="dep1_a" href="../news/">NEWS</a>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/contact.html">CONTACT</a>
+			</li>
+			<!-- <li>
+				<a class="dep1_a">ABOUT US <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb snb1">
+					<li><a class="fs15" href="../sub/sub0101.html">회사 소개</a></li>
+					<li><a class="fs15" href="../sub/sub0102.html">연혁</a></li>
+					<li><a class="fs15" href="../sub/sub0103.html">팀 소개</a></li>
+					<li><a href="../sub/sub0104.html">주요 실적</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/sub0201.html">TECH</a>
+			</li>
+			
+			<li>
+				<a class="dep1_a">NEWS <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb snb3">
+					<li><a href="../notice/">공지사항</a></li>
+					<li><a href="../news/">보도자료</a></li>
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/sub0401.html">CONTACT</a>
+			</li> -->
+		</ul>		
+	</div>
+	<header class="m_header mb">
+		<div class="inner flex_space h100">
+			<div class="m_open"><i class="fa-solid fa-bars"></i></div>
+			<div class="logom">	<a href="../"><img src="../theme/basic/img/logo2.png" alt=""></a></div>
+		</div>
+	</header>
+	<div class="menu_mbg"></div>
+	<div class="menu_m">
+		<div class="close_btn_m"><i class="fa-solid fa-xmark"></i></div>
+			<ul class="menu_ul_m">
+				<li>
+					<a href="../sub/about.html">COMPANY</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a class="fs15" href="../sub/about.html">About us</a></li>
+						<li><a class="fs15" href="../sub/history.html">History</a></li>
+						<!-- <li><a class="fs15" href="../sub/team.html">Team</a></li> -->
+						<li><a href="../sub/achieve.html">Achievement</a></li>	
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/measurewiz.html">PRODUCT</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a class="fs15" href="../sub/measurewiz.html">MeasureWiz</a></li>
+						<li><a class="fs15" href="../sub/vetwiz.html">VetWiz</a></li>
+						<li><a class="fs15" href="../sub/sleepwiz.html">SleepWiz</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../news/">NEWS</a>
+				</li>
+				<li>
+					<a href="../sub/contact.html">CONTACT</a>
+				</li>
+				<!-- <li>
+					<a href="../sub/sub0101.html">ABOUT US</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a href="../sub/sub0101.html">회사 소개</a></li>
+						<li><a href="../sub/sub0102.html">연혁</a></li>
+						<li><a href="../sub/sub0103.html">팀 소개</a></li>
+						<li><a href="../sub/sub0104.html">주요 실적</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/sub0201.html">TECH</a>
+				</li>
+				<li>
+					<a href="../notice/">NEWS</span></a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a href="../notice/">공지사항</a></li>
+						<li><a href="../news/">보도자료</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/sub0401.html">CONTACT</a>
+				</li> -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+<!-- <script>
+	$('.header').mouseenter(function(){
+		$('.snb').stop().fadeIn(200);
+		$('.snb_bg').stop().fadeIn(200);
+	});
+	$('.header').mouseleave(function(){
+		$('.snb').stop().fadeOut(200);
+		$('.snb_bg').stop().fadeOut(200);
+	});
+</script> -->
+<script>
+	$('.dep1_a, .dep1_a span').click(function(){
+		var slcArea = $(this).siblings('.snb').css('display');
+		$('.snb').fadeOut(200);
+		if(slcArea != 'block'){
+			$(this).siblings('.snb').fadeIn(200);
+		}else{
+			$(this).siblings('.snb').fadeOut(200);
+		}
+	});
+
+	$(document).click(function(e){
+		if(!$(e.target).is('.dep1_a, .dep1_a span')){
+			$('.snb').fadeOut(200);
+		}
+	});
+</script>
+
+<script>
+	//모바일
+	$(document).ready(function(){
+		$('.m_open').click(function(){
+			$('.menu_m').addClass('on');
+			$('.menu_mbg').show();
+		});
+		$('.close_btn_m').add('.menu_mbg').click(function(){
+			$('.menu_m').removeClass('on');
+			$('.menu_mbg').hide();
+		});
+
+		$('.menu_ul_m > li > .down_m').click(function(){
+			
+			var thisdis = $(this).siblings('.sub_menu_m').css("display");
+			if(thisdis == "none"){
+				$('.sub_menu_m').slideUp(500);
+				$('.menu_ul_m > li > .down_m i').attr('class','fas fa-angle-down');
+				$('.menu_ul_m > li > .down_m i').css('color','#495057');
+				$('.menu_ul_m > li').removeClass('active');
+				$(this).siblings('.sub_menu_m').slideDown(400);
+				$(this).children('i').attr('class','fas fa-angle-up');
+				$(this).children('i').css('color','#fff');
+				$(this).parent('.menu_ul_m > li').addClass('active');
+			} else{
+				$(this).siblings('.sub_menu_m').slideUp(500);
+				$(this).children('i').attr('class','fas fa-angle-down');
+				$(this).parent('.menu_ul_m > li').removeClass('active');
+				$(this).children('i').css('color','#495057');
+			}
+		});
+
+		$('.sub_menu_m > li > .down_m2').click(function(){
+			
+			var thisdis2 = $(this).siblings('.sub_menu_m2').css("display");
+			if(thisdis2 == "none"){
+				$('.sub_menu_m2').slideUp(500);
+				$('li > .down_m2 i').attr('class','fas fa-angle-down');
+				$('li > .down_m2 i').css('color','#495057');
+				$('.sub_menu_m > li').removeClass('active');
+				$(this).siblings('.sub_menu_m2').slideDown(400);
+				$(this).children('i').attr('class','fas fa-angle-up');
+				$(this).children('i').css('color','#fff');
+				$(this).parent('.sub_menu_m > li').addClass('active');
+			} else{
+				$(this).siblings('.sub_menu_m2').slideUp(500);
+				$(this).children('i').attr('class','fas fa-angle-down');
+				$(this).parent('.sub_menu_m > li').removeClass('active');
+				$(this).children('i').css('color','#495057');
+			}
+		});
+	});
+</script>
+
+<!-- <script>
+	$(window).on('scroll',function(){
+		if($(this).scrollTop() > 10){
+			$('.header').addClass('scroll');
+		} else {
+			$('.header').removeClass('scroll');
+		}
+	});
+</script> -->
+
+<div id="sub_div" class='sb_bk'>
+		<div class="sb_top">
+		<div class="inner">
+			<p class="top_tit"></p>
+			<p class="top_txt">TEAM</p>
+					</div>
+	</div>
+			<div class="sub_top hide">
+		<p class="sub_tit" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300"></p>
+		<p class="sub_txt sub_txt_hide" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400"></p>
+	</div>
+	<div class="r1163 inner innerx">
+
+<div class="s13 team">
+	<div class="inner">
+		<ul class="s13_ul">
+			<li>
+				<img src="../theme/basic/img/s13_img01.jpg" alt="">
+				<h2>CEO</h2>
+				<h3>김지용</h3>
+				<p>대표이사</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img11.jpg" alt="">
+				<h2>Advisor</h2>
+				<h3>이성환</h3>
+				<p>비상근 고문</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img12.jpg" alt="">
+				<h2>CINO</h2>
+				<h3>윤용주</h3>
+				<p>최고 혁신 경영자</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img13.jpg" alt="">
+				<h2>Advisor</h2>
+				<h3>유보경</h3>
+				<p>고문</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img02.jpg" alt="">
+				<h2>사내이사</h2>
+				<h3>권용석</h3>
+				<p>SleepWiz 총괄</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img03.jpg" alt="">
+				<h2>연구소장</h2>
+				<h3>신기환</h3>	
+				<p>VetWiz 총괄</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img04.jpg" alt="">
+				<h2>연구팀장</h2>
+				<h3>조하나</h3>	
+				<p>MeasureWiz 총괄</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img08.jpg" alt="">
+				<h2>연구원</h2>
+				<h3>곽헌규</h3>	
+				<p>인공지능 모델 개발</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img05.jpg" alt="">
+				<h2>대리</h2>
+				<h3>최한결</h3>	
+				<p>PC 및 모바일 앱 개발</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img14.jpg" alt="">
+				<h2>사원</h2>
+				<h3>최범식</h3>	
+				<p>모바일 앱 개발</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img06.jpg" alt="">
+				<h2>대리</h2>
+				<h3>박정수</h3>	
+				<p>하드웨어 개발</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img07.jpg" alt="">
+				<h2>주임</h2>
+				<h3>김혜수</h3>	
+				<p>마케팅</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img09.jpg" alt="">
+				<h2>매니저</h2>
+				<h3>홍서연</h3>	
+				<p>MD</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img10.jpg" alt="">
+				<h2>디자이너</h2>
+				<h3>이효준</h3>	
+				<p>제품 디자인</p>
+			</li>
+			<li>
+				<img src="../theme/basic/img/s13_img15.jpg" alt="">
+				<h2>연구원</h2>
+				<h3>안형주</h3>	
+				<p>MD</p>
+			</li>
+		</ul>
+	</div>
+</div>
+
+
+<script>
+	$(window).on('scroll',function(){
+		var winPos = $(window).scrollTop();
+		var barHeight = winPos - 450;
+		$('.scrBar .bar').stop().animate({height: barHeight + "px"},400);
+	});
+</script>	
+
+	</div>
+</div>
+
+<div class="footer">
+	<div class="inner">
+		<div class="ft_logo"><img class="logo1" src="../theme/basic/img/logo3.png" alt=""></div>
+		<div class="flex_box">
+			<div class="ft_info">
+				<p class="ft_p">
+					<span class="ft_pd"><b>대표 : </b>김지용</span>
+					<span class="ft_pd"><b>사업자번호 : </b>603-87-02318</span>
+				</p>
+				<p class="ft_p">
+					<span class="ft_pd"><b>E. </b>office@neurowiztek.com</span>
+				</p>
+				<p class="ft_p">
+					서울특별시 성북구 정릉로 161 메디사이언스 파크 진리관 202호
+				</p>
+			</div>
+			<div class="ft_co">
+				<ul class="co_ul">
+					<li><a href="../privacy.html">개인정보처리방침</a></li>
+					<li><a href="../provision.html">이용약관</a></li>
+				</ul>
+				<small class="copy">Copyright NEUROWIZTEK All Rights reserved.</small>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	$('.sb_top_bg').waypoint(function() {
+		$('.sb_top_bg').addClass('Ani');
+		}, { offset: '100%'
+	});
+</script>
+
+
+<!-- } 하단 끝 -->
+
+<script>
+$(function() {
+    // 폰트 리사이즈 쿠키있으면 실행
+    font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+
+</body>
+</html>

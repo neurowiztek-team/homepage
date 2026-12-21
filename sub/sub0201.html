@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+
+<meta name="format-detection" content="telephone=no, address=no, email=no" />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="canonical" href="../">
+<meta name="title" content="뉴로위즈텍">
+<meta name="keywords" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지"/>
+<meta name="description" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지"/>
+<meta property="og:type" content="website">
+<meta property="og:title" content="뉴로위즈텍">
+<meta property="og:description" content="뉴로위즈텍 수면테크 슬립테크 수면케어 홈수면 수면유도 뇌파 수면베게 스마트베게 수면관리 숙면유지">
+<meta property="og:url" content="/">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes">
+<meta property="og:image" content="/bc.png" />
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="shortcut icon" href="../favicon.ico">
+<title>뉴로위즈텍</title>
+<link rel="stylesheet" href="../theme/basic/css/default.css">
+<link rel="stylesheet" href="../js/font-awesome/css/font-awesome.min.css">
+<!--[if lte IE 8]>
+<script src="../js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "";
+var g5_bbs_url   = "/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="../js/jquery-1.12.4.min.js"></script>
+<script src="../js/jquery-migrate-1.4.1.min.js"></script>
+<script src="../js/jquery.menu.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/wrest.js"></script>
+<script src="../js/placeholders.min.js"></script>
+</head>
+<body>
+<link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css">
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/earlyaccess/notosanskr.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<link rel="stylesheet" href="../css/jquery.fullPage.css">
+<script src="../js/fullPage.js"></script>
+<link rel="stylesheet" href="../css/swiper.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/js/swiper.min.js"></script>
+<link rel="stylesheet" href="../css/noto-sans.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script>
+  AOS.init();
+</script>
+
+
+<!-- <div class="header_wrap">
+	<div class="header">
+		<div class="snb_bg"></div>
+		<div class="logo">
+			<a href="../">
+				<img class="logo1" src="../theme/basic/img/logo1.png" alt="">
+				<img class="logo2" src="../theme/basic/img/logo2.png" alt="">
+			</a>
+		</div>
+		<ul class="gnb">
+			<li>
+				<a class="dep1_a" href="">ABOUT US</a>
+				<ul class="snb snb1">
+					<li><a class="fs15" href="">회사 소개</a></li>
+					<li><a class="fs15" href="">연혁</a></li>
+					<li><a class="fs15" href="">팀원 소개</a></li>
+					<li><a href="">주요 실적</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="">TECH</a>
+			</li>
+			
+			<li>
+				<a class="dep1_a" href="">NEWS</a>
+				<ul class="snb snb3">
+					<li><a href="">공지사항</a></li>
+					<li><a href="">보도자료</a></li>
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="">CONTACT</a>
+				<ul class="snb snb4">
+					<li><a href="">문의하기</a></li>
+									</ul>
+			</li>
+		</ul>		
+	</div>
+</div> -->
+<div class="header_wrap">
+	<div class="header pc">
+		<div class="snb_bg"></div>
+		<div class="logo">
+			<a href="../">
+				<img class="logo1" src="../theme/basic/img/logo4.png" alt="">
+				<img class="logo2" src="../theme/basic/img/logo2.png" alt="">
+			</a>
+		</div>
+		<ul class="gnb">
+			<li>
+				<a class="dep1_a">COMPANY <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb">
+					<li><a class="fs15" href="../sub/about.html">About us</a></li>
+					<li><a class="fs15" href="../sub/history.html">History</a></li>
+					<!-- <li><a class="fs15" href="../sub/team.html">Team</a></li> -->
+					<li><a href="../sub/achieve.html">Achievement</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a">PRODUCT <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb">
+					<li><a class="fs15" href="../sub/measurewiz.html">MeasureWiz</a></li>
+					<li><a class="fs15" href="../sub/vetwiz.html">VetWiz</a></li>
+					<li><a class="fs15" href="../sub/sleepwiz.html">SleepWiz</a></li>
+				</ul>
+			</li>
+			
+			<li>
+				<a class="dep1_a" href="../news/">NEWS</a>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/contact.html">CONTACT</a>
+			</li>
+			<!-- <li>
+				<a class="dep1_a">ABOUT US <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb snb1">
+					<li><a class="fs15" href="../sub/sub0101.html">회사 소개</a></li>
+					<li><a class="fs15" href="../sub/sub0102.html">연혁</a></li>
+					<li><a class="fs15" href="../sub/sub0103.html">팀 소개</a></li>
+					<li><a href="../sub/sub0104.html">주요 실적</a></li>					
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/sub0201.html">TECH</a>
+			</li>
+			
+			<li>
+				<a class="dep1_a">NEWS <span class="material-symbols-outlined ico">expand_more</span></a>
+				<ul class="snb snb3">
+					<li><a href="../notice/">공지사항</a></li>
+					<li><a href="../news/">보도자료</a></li>
+				</ul>
+			</li>
+			<li>
+				<a class="dep1_a" href="../sub/sub0401.html">CONTACT</a>
+			</li> -->
+		</ul>		
+	</div>
+	<header class="m_header mb">
+		<div class="inner flex_space h100">
+			<div class="m_open"><i class="fa-solid fa-bars"></i></div>
+			<div class="logom">	<a href="../"><img src="../theme/basic/img/logo2.png" alt=""></a></div>
+		</div>
+	</header>
+	<div class="menu_mbg"></div>
+	<div class="menu_m">
+		<div class="close_btn_m"><i class="fa-solid fa-xmark"></i></div>
+			<ul class="menu_ul_m">
+				<li>
+					<a href="../sub/about.html">COMPANY</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a class="fs15" href="../sub/about.html">About us</a></li>
+						<li><a class="fs15" href="../sub/history.html">History</a></li>
+						<!-- <li><a class="fs15" href="../sub/team.html">Team</a></li> -->
+						<li><a href="../sub/achieve.html">Achievement</a></li>	
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/measurewiz.html">PRODUCT</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a class="fs15" href="../sub/measurewiz.html">MeasureWiz</a></li>
+						<li><a class="fs15" href="../sub/vetwiz.html">VetWiz</a></li>
+						<li><a class="fs15" href="../sub/sleepwiz.html">SleepWiz</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../news/">NEWS</a>
+				</li>
+				<li>
+					<a href="../sub/contact.html">CONTACT</a>
+				</li>
+				<!-- <li>
+					<a href="../sub/sub0101.html">ABOUT US</a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a href="../sub/sub0101.html">회사 소개</a></li>
+						<li><a href="../sub/sub0102.html">연혁</a></li>
+						<li><a href="../sub/sub0103.html">팀 소개</a></li>
+						<li><a href="../sub/sub0104.html">주요 실적</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/sub0201.html">TECH</a>
+				</li>
+				<li>
+					<a href="../notice/">NEWS</span></a>
+					<button class="down_m"><i class="fas fa-angle-down"></i></button>
+					<ul class="sub_menu_m">
+						<li><a href="../notice/">공지사항</a></li>
+						<li><a href="../news/">보도자료</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="../sub/sub0401.html">CONTACT</a>
+				</li> -->
+			</ul>
+		</div>
+	</div>
+</div>
+
+<!-- <script>
+	$('.header').mouseenter(function(){
+		$('.snb').stop().fadeIn(200);
+		$('.snb_bg').stop().fadeIn(200);
+	});
+	$('.header').mouseleave(function(){
+		$('.snb').stop().fadeOut(200);
+		$('.snb_bg').stop().fadeOut(200);
+	});
+</script> -->
+<script>
+	$('.dep1_a, .dep1_a span').click(function(){
+		var slcArea = $(this).siblings('.snb').css('display');
+		$('.snb').fadeOut(200);
+		if(slcArea != 'block'){
+			$(this).siblings('.snb').fadeIn(200);
+		}else{
+			$(this).siblings('.snb').fadeOut(200);
+		}
+	});
+
+	$(document).click(function(e){
+		if(!$(e.target).is('.dep1_a, .dep1_a span')){
+			$('.snb').fadeOut(200);
+		}
+	});
+</script>
+
+<script>
+	//모바일
+	$(document).ready(function(){
+		$('.m_open').click(function(){
+			$('.menu_m').addClass('on');
+			$('.menu_mbg').show();
+		});
+		$('.close_btn_m').add('.menu_mbg').click(function(){
+			$('.menu_m').removeClass('on');
+			$('.menu_mbg').hide();
+		});
+
+		$('.menu_ul_m > li > .down_m').click(function(){
+			
+			var thisdis = $(this).siblings('.sub_menu_m').css("display");
+			if(thisdis == "none"){
+				$('.sub_menu_m').slideUp(500);
+				$('.menu_ul_m > li > .down_m i').attr('class','fas fa-angle-down');
+				$('.menu_ul_m > li > .down_m i').css('color','#495057');
+				$('.menu_ul_m > li').removeClass('active');
+				$(this).siblings('.sub_menu_m').slideDown(400);
+				$(this).children('i').attr('class','fas fa-angle-up');
+				$(this).children('i').css('color','#fff');
+				$(this).parent('.menu_ul_m > li').addClass('active');
+			} else{
+				$(this).siblings('.sub_menu_m').slideUp(500);
+				$(this).children('i').attr('class','fas fa-angle-down');
+				$(this).parent('.menu_ul_m > li').removeClass('active');
+				$(this).children('i').css('color','#495057');
+			}
+		});
+
+		$('.sub_menu_m > li > .down_m2').click(function(){
+			
+			var thisdis2 = $(this).siblings('.sub_menu_m2').css("display");
+			if(thisdis2 == "none"){
+				$('.sub_menu_m2').slideUp(500);
+				$('li > .down_m2 i').attr('class','fas fa-angle-down');
+				$('li > .down_m2 i').css('color','#495057');
+				$('.sub_menu_m > li').removeClass('active');
+				$(this).siblings('.sub_menu_m2').slideDown(400);
+				$(this).children('i').attr('class','fas fa-angle-up');
+				$(this).children('i').css('color','#fff');
+				$(this).parent('.sub_menu_m > li').addClass('active');
+			} else{
+				$(this).siblings('.sub_menu_m2').slideUp(500);
+				$(this).children('i').attr('class','fas fa-angle-down');
+				$(this).parent('.sub_menu_m > li').removeClass('active');
+				$(this).children('i').css('color','#495057');
+			}
+		});
+	});
+</script>
+
+<!-- <script>
+	$(window).on('scroll',function(){
+		if($(this).scrollTop() > 10){
+			$('.header').addClass('scroll');
+		} else {
+			$('.header').removeClass('scroll');
+		}
+	});
+</script> -->
+
+<div id="sub_div">
+		<div class="sub_top sub_top12">
+		<p class="sub_tit" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">TECH</p>
+		<p class="sub_txt sub_txt_hide" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400"></p>
+	</div>
+	<div class="r1163 inner innerx">
+
+<div class="s21">
+	<article class="sec_top">
+		<div class="inner">
+			<div class="inner">
+				<p class="s_tit" data-aos="fade-up" data-aos-duration="800" data-aos-delay="900">원스톱 수면 케어 서비스</p>
+				<p class="s_txt" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1200">
+					슬립위즈는 수면 뇌파 분석을 통해 정확한 수면 모니터링부터<BR>
+					인공지능 수면 AI의 사용자 맞춤형 수면 케어 서비스까지 원스톱으로 제공합니다.
+				</p>
+			</div>
+
+			<ul class="s21_ul">
+				<li>
+					<img src="../theme/basic/img/s2_img01.png" alt="">
+					<h2>무구속 뇌파 모니터링</h2>
+				</li>
+				<li>
+					<img src="../theme/basic/img/s2_img02.png" alt="">
+					<h2>수면 AI 분석</h2>
+				</li>
+				<li>
+					<img src="../theme/basic/img/s2_img03.png" alt="">
+					<h2>수면 케어 <br>(수면 유도, 숙면 유지, 상쾌한 기상)</h2>
+				</li>
+				<li>
+					<img src="../theme/basic/img/s2_img04.png" alt="">
+					<h2>수면 리포트</h2>
+				</li>
+
+			</ul>
+			
+			<ul class="s21_ul01">
+				<li>
+					<div class="txt_box">
+						<p class="p1">무구속 뇌파 모니터링</p>
+						<p class="p2">슬립위즈는 무구속 베개로 똑똑한 AI가 뇌파 분석을 통한 <br>
+						수면 케어를 자동으로 진행합니다.<br>
+						내장배터리와 USB케이블을 통해 간단하고 편리하게 충전합니다.</p>
+					</div>
+				</li>
+				<li>
+					<img src="../theme/basic/img/s2_img05.png" alt="">
+				</li>
+			</ul>
+
+			<ul class="s21_ul01">
+				<li>
+					<img src="../theme/basic/img/s2_img06.png" alt="">
+				</li>
+				<li>
+					<div class="txt_box">
+						<p class="p1">수면 AI 분석</p>
+						<p class="p2">수면 전 피츠버그 수면 질 지수, 브루넬 감정지수, Psychomotor <br>
+						vigilance test 등 각종 검증된 수면 진단 평가를 진행합니다.<br>
+						더불어 실시간 수면 뇌파 측정을 통하여 인공지능 AI가 <br>
+						데이터 기반으로 수면 단계를 분석합니다.<br>
+						이러한 정확한 수면 단계 분석은 실효성 있는 <br>
+						수면 케어 서비스로 이어집니다.</p>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</article>
+	
+
+	<article class="sec_middle">
+		<div class="inner">
+
+			<div class="sleep_swip_box sleep_swip_box1">
+				<div class="swiper-container sleep_swiper sleep_swiper1">
+					<ul class="swiper-wrapper">
+						<li class="swiper-slide slide1">
+							<div class="txt_box">
+								<p class="txt1">수면 케어</p>
+								<p class="txt2">사용자의 WAKE, REM, NREM 수면 단계에 따라<br> 수면 AI가 사용자에게 알맞은 수면음으로 수면 케어를 합니다.</p>
+								<p class="txt3">
+									# 수면을 위한 수면 유도음 <br>
+									# 숙면 유지를 위한 숙면 유지음 <br>
+									# 상쾌한 기상을 위한 기상 유도음
+								</p>
+							</div>	
+						</li>
+						<li class="swiper-slide slide2">
+							<div class="txt_box">
+								<p class="txt1">수면 케어</p>
+								<p class="txt2">사용자의 WAKE, REM, NREM 수면 단계에 따라<br> 수면 AI가 사용자에게 알맞은 수면음으로 수면 케어를 합니다.</p>
+								<p class="txt3">
+									# 수면을 위한 수면 유도음 <br>
+									# 숙면 유지를 위한 숙면 유지음 <br>
+									# 상쾌한 기상을 위한 기상 유도음
+								</p>
+							</div>	
+						</li>
+					</ul>
+					<div class="swiper-button-next next_btn1"><span class="material-symbols-outlined">arrow_forward_ios</span></div>
+					<div class="swiper-button-prev prev_btn1"><span class="material-symbols-outlined">arrow_back_ios</span></div>
+				</div>
+				<div class="img_cont img_cont1">
+					<div class="img_box img_box1"></div>
+					<div class="img_box img_box1"></div>
+				</div>
+			</div>
+
+			
+			<div class="sleep_swip_box sleep_swip_box2">
+				<div class="swiper-container sleep_swiper sleep_swiper2">
+					<ul class="swiper-wrapper">
+						<li class="swiper-slide slide1">
+							<div class="txt_box">
+								<p class="txt1">수면 리포트</p>
+								<p class="txt2">슬립위즈 모바일 앱의 데일리 수면 리포트를 통해서 <br>나의 수면 결과를 한 눈으로 확인 할 수 있습니다. <br>오늘의 수면 점수, 지난 밤의 수면 단계, 수면 시간 등을 나타냅니다.</p>
+							</div>	
+						</li>
+						<li class="swiper-slide slide2">
+							<div class="txt_box">
+								<p class="txt1">수면 리포트</p>
+								<p class="txt2">슬립위즈 모바일 앱의 데일리 수면 리포트를 통해서 <br>나의 수면 결과를 한 눈으로 확인 할 수 있습니다. <br>오늘의 수면 점수, 지난 밤의 수면 단계, 수면 시간 등을 나타냅니다.</p>
+							</div>	
+						</li>
+					</ul>
+					<div class="swiper-button-next next_btn2"><span class="material-symbols-outlined">arrow_forward_ios</span></div>
+					<div class="swiper-button-prev prev_btn2"><span class="material-symbols-outlined">arrow_back_ios</span></div>
+				</div>
+				<div class="img_cont img_cont2">
+					<div class="img_box img_box2"></div>
+					<div class="img_box img_box2"></div>
+				</div>
+			</div>
+
+			<script>
+			var swiper1 = new Swiper('.sleep_swiper1', {
+				effect: 'fade',
+				pagination: {
+					mode: 'horizontal',
+					el: '.swiper-pagination',
+					clickable: true,
+				},
+				autoplay: {
+					delay: 5000,
+					disableOnInteraction: false,
+				},
+				loop: true,
+				navigation: {
+					nextEl: '.next_btn1',
+					prevEl: '.prev_btn1',
+				},
+				on: {
+					slideChange: function () {
+						$('.img_box1').removeClass('on');
+						$('.img_box1').eq(this.realIndex).addClass('on');
+					}
+				}
+			});
+
+			var swiper2 = new Swiper('.sleep_swiper2', {
+				effect: 'fade',
+				pagination: {
+					mode: 'horizontal',
+					el: '.swiper-pagination',
+					clickable: true,
+				},
+				autoplay: {
+					delay: 5000,
+					disableOnInteraction: false,
+				},
+				loop: true,
+				navigation: {
+					nextEl: '.next_btn2',
+					prevEl: '.prev_btn2',
+				},
+				on: {
+					slideChange: function () {
+						$('.img_box2').removeClass('on');
+						$('.img_box2').eq(this.realIndex).addClass('on');
+					}
+				}
+			});
+			</script>
+		</div>
+	</article>
+
+
+	<article class="sec_bottom">
+		<div class="inner">
+			<div class="s21_sub_tit">임상 시험</div>
+			<ul class="s21_ul04">
+				<li>
+					<img src="../theme/basic/img/s2_img05.jpg" alt="">
+				</li>
+				<li>
+					<div class="txt_box">
+						<p class="p1">수면 뇌파 센싱시스템</p>
+						<p class="p2">SNR 5 dB, 임피던스 20kΩ 이상의 고품질 뇌파 측정 성능 확인</p>
+					</div>
+					<div class="txt_box">
+						<p class="p1">수면 유도(20명의 임상시험)</p>
+						<p class="p2">약 90% 이상 수면 유도 효과 확인(2022.01~03)</p>
+					</div>
+					<div class="txt_box">
+						<p class="p1">원스탑시스템</p>
+						<p class="p2">80명 임상 시험 진행 중 (2022.11~ 2023)</p>
+					</div>
+				</li>
+			</ul>
+			<!-- <div class="sec sec01">
+				<p class="sec_b_tit">수면 뇌파 센싱 시스템</p>
+				<p class="sec_b_txt">SNR 5 dB, 임피던스 20kÙ 이상의 고품질 뇌파 측정 성능 확인</p>
+				<ul class="img_ul">
+					<li>
+						<div class="img_box"><img src="../theme/basic/img/s21_bottom_sec1_img1.png" alt="" /></div>
+						<p class="txt">측정 뇌파</p>
+					</li>
+					<li>
+						<div class="img_box"><img src="../theme/basic/img/s21_bottom_sec1_img2.png" alt="" /></div>
+						<p class="txt">주파수 분석</p>
+					</li>
+					<li class="tb_wrap tb_wrap1">
+						<table>
+							<thead>
+								<tr>
+									<td class="td_c">횟수</td>
+									<td class="td_c">신호대잡음비(SNR)</td>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>1</td>
+									<td>4.82</td>
+								</tr>
+								<tr>
+									<td>2</td>
+									<td>5.51</td>
+								</tr>
+								<tr>
+									<td>3</td>
+									<td>6.85</td>
+								</tr>
+								<tr>
+									<td>4</td>
+									<td>6.25</td>
+								</tr>
+								<tr>
+									<td>평균</td>
+									<td>5.85 ± 0.76 db</td>
+								</tr>
+								<tr>
+									<td>병원</td>
+									<td>6.41 ± 2.58 db</td>
+								</tr>
+							</tbody>
+						</table>
+					</li>
+				</ul>
+			</div>
+			<div class="sec sec02">
+				<p class="sec_b_tit">수면 유도</p>
+				<p class="sec_b_txt">20명 임상 시험 완료하여 약 90% 이상 수면 유도 효과 확인 (2022.01 ~ 03)</p>
+				<div class="tb_wrap tb_wrap2">
+					<table>
+						<tr>
+							<td class="td_c">Auditory stimulation</td>
+							<td class="td_c">Sleep</td>
+							<td class="td_c">Wake</td>
+							<td class="td_c">Ratio(%)</td>
+						</tr>
+						<tr>
+							<td class="td_c">Sham</td>
+							<td>11</td>
+							<td>9</td>
+							<td>55</td>
+						</tr>
+						<tr>
+							<td class="td_c">Repetitive beep</td>
+							<td>13</td>
+							<td>7</td>
+							<td>65</td>
+						</tr>
+						<tr>
+							<td class="td_c">Binaural beat</td>
+							<td>14</td>
+							<td>6</td>
+							<td>70</td>
+						</tr>
+						<tr>
+							<td class="td_c">White noise</td>
+							<td>11</td>
+							<td>9</td>
+							<td>55</td>
+						</tr>
+						<tr>
+							<td class="td_c">Rasiny sound</td>
+							<td>13</td>
+							<td>7</td>
+							<td>65</td>
+						</tr>
+						<tr>
+							<td class="td_c">All</td>
+							<td>18</td>
+							<td>2</td>
+							<td>90</td>
+						</tr>
+					</table>
+				</div>
+			
+				<div class="tb_wrap tb_wrap3">
+					<table>
+						<tr>
+							<td class="td_c"></td>
+							<td class="td_c" colspan="3">Good (PSQI&Lt;5)</td>
+							<td class="td_c" colspan="3">Poor (PSQI≥5)</td>
+						</tr>
+						<tr>
+							<td class="td_c">Auditory stimulation</td>
+							<td class="td_c">Sleep</td>
+							<td class="td_c">Wake</td>
+							<td class="td_c">Ratio(%)</td>
+							<td class="td_c">Sleep</td>
+							<td class="td_c">Wake</td>
+							<td class="td_c">Ratio(%)</td>
+						</tr>
+						<tr>
+							<td class="td_c">Sham</td>
+							<td>3</td>
+							<td>7</td>
+							<td>30</td>
+							<td>8</td>
+							<td>2</td>
+							<td>80</td>
+						</tr>
+						<tr>
+							<td class="td_c">Repetitive beep</td>
+							<td>6</td>
+							<td>4</td>
+							<td>60</td>
+							<td>7</td>
+							<td>3</td>
+							<td>70</td>
+						</tr>
+						<tr>
+							<td class="td_c">Binaural beat</td>
+							<td>6</td>
+							<td>4</td>
+							<td>60</td>
+							<td>8</td>
+							<td>2</td>
+							<td>80</td>
+						</tr>
+						<tr>
+							<td class="td_c">White noise</td>
+							<td>5</td>
+							<td>5</td>
+							<td>50</td>
+							<td>6</td>
+							<td>4</td>
+							<td>60</td>
+						</tr>
+						<tr>
+							<td class="td_c">Rasiny sound</td>
+							<td>8</td>
+							<td>2</td>
+							<td>80</td>
+							<td>5</td>
+							<td>5</td>
+							<td>50</td>
+						</tr>
+					</table>
+					<p class="tb_txt">PSQI : Pittsburg Sleep Quality Index / Poor 그룹 : PSQI 5이상인 경우 / Good 그룹 : PSQI 5미만인 경우</p>
+				</div>
+			</div>
+			<div class="sec sec03">
+				<p class="sec_b_tit">원스탑 시스템</p>
+				<p class="sec_b_txt">80명 임상 시험 진행 중 (2022.11 ~ 2023)</p>
+				<ul class="img_ul">
+					<li>
+						<div class="img_box"><img src="../theme/basic/img/s21_bottom_sec3_img1.png" alt="" /></div>
+						<p class="txt">수면 유도</p>
+					</li>
+					<li>
+						<div class="img_box"><img src="../theme/basic/img/s21_bottom_sec3_img2.png" alt="" /></div>
+						<p class="txt">상쾌한 기상</p>
+					</li>
+					<li>
+						<div class="img_box"><img src="../theme/basic/img/s21_bottom_sec3_img3.png" alt="" /></div>
+						<p class="txt">숙면 유지</p>
+					</li>
+				</ul>
+			</div> -->
+		</div>
+	</article>
+
+</div>
+
+
+<script>
+	$(window).on('scroll',function(){
+		var winPos = $(window).scrollTop();
+		var barHeight = winPos - 450;
+		$('.scrBar .bar').stop().animate({height: barHeight + "px"},400);
+	});
+</script>	
+
+	</div>
+</div>
+
+<div class="footer">
+	<div class="inner">
+		<div class="ft_logo"><img class="logo1" src="../theme/basic/img/logo3.png" alt=""></div>
+		<div class="flex_box">
+			<div class="ft_info">
+				<p class="ft_p">
+					<span class="ft_pd"><b>대표 : </b>김지용</span>
+					<span class="ft_pd"><b>사업자번호 : </b>603-87-02318</span>
+				</p>
+				<p class="ft_p">
+					<span class="ft_pd"><b>E. </b>office@neurowiztek.com</span>
+				</p>
+				<p class="ft_p">
+					서울특별시 성북구 정릉로 161 메디사이언스 파크 진리관 202호
+				</p>
+			</div>
+			<div class="ft_co">
+				<ul class="co_ul">
+					<li><a href="../privacy.html">개인정보처리방침</a></li>
+					<li><a href="../provision.html">이용약관</a></li>
+				</ul>
+				<small class="copy">Copyright NEUROWIZTEK All Rights reserved.</small>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	$('.sb_top_bg').waypoint(function() {
+		$('.sb_top_bg').addClass('Ani');
+		}, { offset: '100%'
+	});
+</script>
+
+
+<!-- } 하단 끝 -->
+
+<script>
+$(function() {
+    // 폰트 리사이즈 쿠키있으면 실행
+    font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+
+</body>
+</html>

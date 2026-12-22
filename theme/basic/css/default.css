@@ -1750,3 +1750,6 @@ sub0201-2
 	#bo_v_con .res_ul li.li_name {width:100%;}
 	#bo_v_con .res_ul li.li_phone {width:100%;}
 }
+/* 스크롤을 내리면 PC 머리글의 로고만 숨긴다 (js/header-logo.js) */
+.header .logo {transition:opacity 0.3s, visibility 0.3s;}
+.header_wrap.logo_hide .header .logo {opacity:0;visibility:hidden;pointer-events:none;}

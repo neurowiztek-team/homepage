@@ -17,6 +17,7 @@
 .wiz .lineup_sec .sec_txt {margin-top:18px;font-size:20px;line-height:1.65;word-break:keep-all;color:#d7dfe6;}
 .wiz .lineup_ul {margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
 .wiz .lineup_ul.col2 {grid-template-columns:repeat(2,1fr);max-width:900px;}
+.wiz .lineup_ul.col1 {grid-template-columns:1fr;max-width:438px;}
 .wiz .lineup_ul .links .link.ask {background:none;}
 .wiz .common_box {margin-top:24px;padding:30px 28px;border:1px solid rgba(255,255,255,0.2);border-radius:12px;background:#0d0f12;}
 .wiz .common_box.col2 {max-width:900px;}

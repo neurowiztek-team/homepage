@@ -12,9 +12,14 @@
   var base = /\.github\.io$/.test(l.hostname) && seg.length > 2 ? '/' + seg[1] + '/' : '/';
   var path = l.pathname.slice(base.length), q = new URLSearchParams(l.search), to = null, m;
   if (path === 'index.php') to = '';
-  else if ((m = path.match(/^sub\/([\w-]+)\.php$/))) to = 'sub/' + m[1] + '.html';
-  else if (path === 'bbs/board.php' && /^(news|notice)$/.test(q.get('bo_table') || ''))
-    to = q.get('bo_table') + '/' + (/^\d+$/.test(q.get('wr_id') || '') ? q.get('wr_id') + '.html' : '');
+  else if ((m = path.match(/^sub\/([\w-]+)\.php$/))) {
+    var old = { sub0101: 'about', sub0102: 'history', sub0104: 'achieve', sub0201: 'sleepwiz', sub0401: 'contact', sub0103: '', team: '' };
+    var name = old.hasOwnProperty(m[1]) ? old[m[1]] : m[1];
+    to = name ? 'sub/' + name + '.html' : '';
+  }
+  else if (path === 'bbs/board.php' && q.get('bo_table') === 'news')
+    to = 'news/' + (/^\d+$/.test(q.get('wr_id') || '') ? q.get('wr_id') + '.html' : '');
+  else if (path === 'bbs/board.php' && q.get('bo_table') === 'notice') to = '';
   else if (path === 'bbs/content.php' && /^(privacy|provision)$/.test(q.get('co_id') || ''))
     to = '';
   window.__home = base;

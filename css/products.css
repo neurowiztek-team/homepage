@@ -65,3 +65,5 @@
   .wiz .lineup_ul .name {font-size:22px;}
   .wiz .sec2 .links .link {width:100%;}
 }
+.wiz .lineup_ul .headset .img_box {background:#d6d5e8;}
+.wiz .lineup_ul .headset .img_box img {object-fit:contain;}

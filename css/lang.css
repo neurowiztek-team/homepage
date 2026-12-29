@@ -1,0 +1,44 @@
+/* LANGUAGE 메뉴에서 지금 보고 있는 언어 표시 (모든 페이지 공통) */
+.header .gnb .lang_snb > li > a.on, .menu_m .lang_snb > li > a.on {color:#12afff;}
+.header .gnb .lang_snb > li > a {display:block;}
+/* 메뉴가 하나 늘어 좁은 화면에서 로고와 겹치지 않게 간격을 줄인다 */
+@media screen and (max-width:960px){
+	.header .gnb > li > .dep1_a {padding:0 9px;}
+}
+
+/* 영문 페이지(en/): 한글용 줄바꿈 규칙을 영어에 맞게 되돌린다 */
+html[lang="en"] p, html[lang="en"] li, html[lang="en"] h3 {word-break:normal;overflow-wrap:break-word;}
+html[lang="en"] #bo_v_con img {max-width:100%;height:auto;}
+html[lang="en"] #bo_v_con p {margin-bottom:16px;font-size:16px;line-height:1.7;}
+html[lang="en"] #bo_v_con .src a {text-decoration:underline;}
+html[lang="en"] .measur .sec1 .p_swip .p_swiper .bg_1 {background-image:url("../theme/basic/img/en/measur_pswip_new1.jpg");}
+html[lang="en"] .measur .sec1 .p_swip .p_swiper .bg_2 {background-image:url("../theme/basic/img/en/measur_pswip_new2.jpg");}
+html[lang="en"] .measur .sec1 .p_swip .p_swiper .bg_3 {background-image:url("../theme/basic/img/en/measur_pswip_new3.jpg");}
+html[lang="en"] .signal .sec1 .p_swip .p_swiper .bg_1 {background-image:url("../theme/basic/img/en/signal_pswip_bg1.jpg");}
+html[lang="en"] .signal .sec1 .p_swip .p_swiper .bg_2 {background-image:url("../theme/basic/img/en/signal_pswip_bg2.jpg");}
+html[lang="en"] .signal .sec1 .p_swip .p_swiper .bg_3 {background-image:url("../theme/basic/img/en/signal_pswip_bg3.jpg");}
+html[lang="en"] .vet .sec1 .tbl_swip .tbl_swiper .bg_1 {background-image:url("../theme/basic/img/en/vet_tblswip_new1.jpg");}
+html[lang="en"] .vet .sec1 .tbl_swip .tbl_swiper .bg_2 {background-image:url("../theme/basic/img/en/vet_tblswip_new2.jpg");}
+html[lang="en"] .vet .sec1 .tbl_swip .tbl_swiper .bg_3 {background-image:url("../theme/basic/img/en/vet_tblswip_new3.jpg");}
+html[lang="en"] .sleep .sec1 .p_swip .p_swiper .bg_1 {background-image:url("../theme/basic/img/en/sleep_pswip_bg1.jpg");}
+html[lang="en"] .sleep .sec1 .p_swip .p_swiper .bg_2 {background-image:url("../theme/basic/img/en/sleep_pswip_bg2.jpg");}
+html[lang="en"] .sleep .sec1 .p_swip .p_swiper .bg_3 {background-image:url("../theme/basic/img/en/sleep_pswip_bg3.jpg");}
+html[lang="en"] .sleep .sec1 .p_swip .p_swiper .bg_4 {background-image:url("../theme/basic/img/en/sleep_pswip_bg4.jpg");}
+@media screen and (min-width:1025px){
+	html[lang="en"] .aboutus .sec1 .inner .txt1 {padding-right:40px;box-sizing:border-box;}
+}
+/* 제품 설명이 가운데 휴대폰·태블릿 그림 뒤로 가려지지 않게 한다 */
+@media screen and (min-width:1025px){
+	html[lang="en"] .wiz:not(.vet) .sec1 .txt_swip .txt_cont {padding-right:max(0px, calc(205px - 10vw));}
+	html[lang="en"] .vet .sec1 .txt_swip .txt_cont {padding-bottom:min(300px, 20vw);}
+	html[lang="en"] .vet .sec1 .txt_swip .txt_cont .tit {font-size:40px;}
+	html[lang="en"] .vet .sec1 .txt_swip .txt_cont .txt, html[lang="en"] .vet .sec1 .txt_swip .txt_cont .dot_ul > li {margin-top:12px;font-size:18px;}
+	html[lang="en"] .vet .sec1 .tbl_swip {width:32vw;max-width:540px;}
+	html[lang="en"] .vet .sec1 .tbl_swip .tbl_swiper {margin-top:3.2%;}
+}
+@media screen and (min-width:1025px) and (max-width:1600px){
+	html[lang="en"] .wiz:not(.vet) .sec1 .txt_swip .txt_cont {padding-right:10vw;}
+}
+/* 뉴스 목록 제목은 자르지 않고 두세 줄로 보여 준다 */
+html[lang="en"] #bo_gall .bo_tit {white-space:normal;overflow:visible;line-height:1.45;text-align:left;width:100%;}
+html[lang="en"] .visual_swiper .slide_txt .middle {line-height:1.35;}

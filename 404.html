@@ -37,6 +37,19 @@ a{color:#2aa9ff}
 <p>주소가 바뀌었거나 없는 페이지입니다.</p>
 <p><a id="home" href="/">뉴로위즈텍 홈으로 가기</a></p>
 </div>
-<script>document.getElementById('home').href = window.__home || '/';</script>
+<script>
+(function () {
+  var home = window.__home || '/', a = document.getElementById('home');
+  a.href = home;
+  // 영문 페이지(/en/)에서 온 방문자에게는 영어로 안내한다.
+  if (location.pathname.indexOf(home + 'en/') !== 0) return;
+  document.documentElement.lang = 'en';
+  document.title = 'Page not found | NeuroWizTek';
+  document.querySelector('h1').textContent = 'Page not found';
+  document.querySelector('p').textContent = 'This page has moved or does not exist.';
+  a.textContent = 'Go to the NeuroWizTek home page';
+  a.href = home + 'en/';
+})();
+</script>
 </body>
 </html>
